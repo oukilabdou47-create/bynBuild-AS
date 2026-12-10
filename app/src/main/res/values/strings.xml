@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Shadow Mapper Pro</string>
+    <string name="accessibility_description">Optional service that maps selected physical keyboard keys to user-configured screen tap locations. Enable it only if you choose to use this feature.</string>
+</resources>
